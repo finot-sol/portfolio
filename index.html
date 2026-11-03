@@ -11,6 +11,7 @@
 </head>
 <body>
  <header>
+  <canvas id="logo" width="120" height="120">Finot Solomon logo</canvas>
    <h1>Finot Solomon</h1>
   <img src="image/profile.jpg" alt="Portrait of Finot Solomon" title="Finot Solomon" width="300" height="300">
   <p>Software Engineering student and aspiring web developer</p>
@@ -30,7 +31,7 @@
     <a href="#contact">Contact</a> |
     <a href="projects.html">All Projects</a>
   </nav>
-  <hr>
+  
 </header>
 <main>
   <section id="about">
@@ -214,7 +215,7 @@
     <h2>Contact</h2>
     <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
     <p>Email: <a href="mailto:finotsolomon08@gmail.com">finotsolomon08@gmail.com</a></p>
-    <a href="tel:+2519xxxxxxxx">+251&nbsp;911&nbsp;xxx&nbsp;xxx</a>
+    <p>Phone: <a href="tel:+2519xxxxxxxx">+251&nbsp;911&nbsp;xxx&nbsp;xxx</a></p>
     <p>GitHub: <a href="https://github.com/finot-sol">github.com/finot-sol</a></p>
     <p>LinkedIn: <a href="https://www.linkedin.com/in/finotsolomon">linkedin.com/in/finotsolomon</a></p>
     <p><a href="files/cv_.pdf" download>Download my <abbr title="Curriculum Vitae">CV</abbr></a></p>
@@ -225,46 +226,101 @@
       <area shape="rect" coords="420,40,580,160" href="mailto:finotsolomon08@gmail.com" alt="Email">
     </map>
 <form action="thankyou.html" method="POST">
-      <div>
-        <label for="name">Your Name:</label><br>
-        <input type="text" id="name" name="name" required placeholder="Enter your full name">
-      </div>
-      
-      <div>
-        <label for="email">Your Email:</label><br>
-        <input type="email" id="email" name="email" required placeholder="name@example.com">
-      </div>
+  
+  <fieldset>
+    <legend>Your Details</legend>
+    <div>
+      <label for="name">Full name:</label>
+      <input type="text" id="name" name="name" required placeholder="Enter your full name">
+    </div>
+    <br>
+    <div>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required placeholder="name@example.com">
+    </div>
+  </fieldset>
 
-      <div>
-        <label for="phone">Phone Number:</label><br>
-        <input type="tel" id="phone" name="phone" pattern="[0-9]{10,}" placeholder="e.g. 0912345678">
-      </div>
+  <fieldset>
+    <legend>Project Details</legend>
+    <div>
+      <label for="phone">Phone (optional):</label>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{10,}" placeholder="e.g. 0912345678">
+    </div>
 
-      <div>
-        <label for="subject">Subject:</label><br>
-        <select id="subject" name="subject" required>
-          <option value="">--Please choose an option--</option>
-          <option value="project">Project Inquiry</option>
-          <option value="feedback">Feedback</option>
-          <option value="other">Other</option>
-        </select>
-      </div>
+    <p>Preferred contact method:</p>
+    <div>
+      <input type="radio" id="contact-email" name="contact_method" value="email" checked>
+      <label for="contact-email">Email</label>
       
-      <div>
-        <label for="message">Your Message:</label><br>
-        <textarea id="message" name="message" rows="4" cols="40" required placeholder="Write your message here..."></textarea>
-      </div>
-      
-      <div>
-        <button type="submit">Send Message</button>
-      </div>
-    </form>
+      <input type="radio" id="contact-phone" name="contact_method" value="phone">
+      <label for="contact-phone">Phone</label>
+    </div>
+    <br>
+    <div>
+      <label for="meeting-date">Preferred meeting date:</label>
+      <input type="date" id="meeting-date" name="meeting_date">
+    </div>
+
+    <div>
+      <label for="project-length">Project length (weeks):</label>
+      <input type="number" id="project-length" name="project_length" min="1" max="52">
+    </div>
+
+    <div>
+      <label for="budget">Your budget (ETB):</label>
+      <input type="number" id="budget" name="budget" step="500">
+    </div>
+
+    <div>
+      <label for="brief">Attach a project brief:</label>
+      <input type="file" id="brief" name="brief">
+    </div>
+
+    <div>
+      <label for="color">Preferred website colour:</label>
+      <input type="color" id="color" name="color" value="#0056b3">
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <div>
+      <label for="rating">How much do you like my portfolio? (1–10):</label>
+      <input type="range" id="rating" name="rating" min="1" max="10" value="8">
+    </div>
+    <br>
+    <legend>Your Message</legend>
+    <div>
+      <label for="subject">Reason for contacting me:</label>
+      <select id="subject" name="subject" required>
+        <option value="internship">Internship offer</option>
+        <option value="project">Project Inquiry</option>
+        <option value="feedback">Feedback</option>
+        <option value="other">Other</option>
+      </select>
+    </div>
+    <br>
+    <div>
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="4" cols="50" required placeholder="Write your message here..."></textarea>
+    </div>
+
+    <div>
+      <input type="checkbox" id="copy" name="copy" value="yes">
+      <label for="copy">Send me a copy of this message</label>
+    </div>
+  </fieldset>
+
+  <br>
+  <div>
+    <button type="submit">Send Message</button>
+    <button type="reset">Clear</button>
+  </div>
+</form>
   </section>
       <section id="embedded-content">
     <h2>Project Inspiration & Location</h2>
     <p>Find my university location or reference resources below:</p>
     
-    <!-- Embedded Google Map or YouTube Video via iframe -->
     <iframe 
       src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126115.3188544073!2d38.68266205!3d9.005401!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b85cef5ab402d%3A0x8467b6b037a24d49!2sAddis%20Ababa%2C%20Ethiopia!5e0!3m2!1sen!2set!4v1610000000000!5m2!1sen!2set" 
       width="600" 
@@ -280,5 +336,24 @@
   <p>&copy; 2026 Finot Solomon. All rights reserved.</p>
   <p>Last updated: <time datetime="2026-11-05">5 November 2026</time></p>
 </footer>
+<script>
+const canvas = document.getElementById('logo');
+const ctx = canvas.getContext('2d');
+
+
+ctx.fillStyle = "#1f5fa8";
+ctx.fillRect(0, 0, 120, 120);
+
+ctx.beginPath();
+ctx.arc(60, 60, 45, 0, 2 * Math.PI);
+ctx.fillStyle = "white";
+ctx.fill();
+
+ctx.fillStyle = "#1f5fa8";
+ctx.font = "bold 36px Arial";
+ctx.textAlign = "center";
+ctx.textBaseline = "middle";
+ctx.fillText("FS", 60, 62);
+</script>
 </body>
 </html>
