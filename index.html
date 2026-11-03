@@ -2,42 +2,55 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of a Software Engineering student and aspiring web developer.">
+  <meta name="keywords" content="portfolio, software engineering, web developer, HTML">
+  <meta name="author" content="Finot Solomon">
   <title>Finot Solomon | Portfolio</title>
   <link rel="icon" type="image/png" href="images/favicon.png">
 </head>
 <body>
- 
+ <header>
   <h1>Finot Solomon</h1>
   <img src="image/profile.jpg" alt="Portrait of Finot Solomon" title="Finot Solomon" width="300" height="300">
   <p>Software Engineering student and aspiring web developer</p>
-  
-  <p>
+  <nav>
     <a href="#about">About</a> |
     <a href="#skills">Skills</a> |
     <a href="#projects">Projects</a> |
     <a href="#education">Education</a> |
     <a href="#contact">Contact</a> |
     <a href="projects.html">All Projects</a>
-  </p>
+  </nav>
   <hr>
-
-  <h2 id="about">About Me</h2>
+</header>
+<main>
+  <section id="about">
+    <h2>About Me</h2>
   <p>Currently, I am immersed in my third year of <strong>Software Engineering</strong> studies. 
      Crafting engaging digital experiences is a genuine passion of mine, and I am fully dedicated to 
      <mark>evolving into a versatile full-stack web developer</mark>.</p>
   <p>My technical toolkit currently features <b>Python</b> and <b>C++</b>, alongside growing familiarity with <i>JavaScript</i>.</p>
   <p>Fun fact: Staying hydrated is my secret fuel—I consume two litres of H<sub>2</sub>O during every coding session!</p>
-  <hr>
-
+  
+</section>
+<aside>
   <h2>What Inspires Me</h2>
   <blockquote>
-    “The best way to predict the future is to invent it.” — Alan Kay
+   "Planting seeds of kindness wherever you go will eventually create a forest of peace." — Jay Shetty
   </blockquote>
   <p>My instructor's mantra is that <q>consistent practice surpasses mere theory</q>, which inspires my daily coding routine.</p>
   <p>Book I am reading: <cite>Clean Code</cite> by Robert C. Martin</p>
-  <hr>
+  <h3>A talk I recommend</h3>
+  <iframe src="https://www.youtube.com/embed/7EmboKQH8lM"
+          width="560" height="315"
+          title="YouTube video: Clean Code by Uncle Bob"
+          allowfullscreen>
+  </iframe>
+</aside>
 
-  <h2 id="skills">Skills</h2>
+  <section id="skills">
+    <h2>Skills</h2>
   <ul>
     <li>Programming Languages
       <ul type="square">
@@ -79,193 +92,100 @@
     <dt>Git and GitHub</dt>
     <dd>Saves versions of my code and shares my projects online.</dd>
   </dl>
-  <hr>
+  </section>
 
-  <h2 id="projects">Projects</h2>
+  <section id="projects">
+    <h2>Projects</h2>
 
-  <h3>Contact Book</h3>
+  <article>Contact Book</article>
   <img src="image/contact-book.png" alt="Screenshot of the contact book running" width="300" height="300">
   <p>The program lets the user add, search, and list names with phone numbers, and quit when done. It stores the contacts in a dictionary. It practices dictionaries, menus with while loops, and functions.</p>
 
-  <h3>Number Guessing Game</h3>
+  <article>Number Guessing Game</article>
   <img src="image/game.png" alt="Screenshot of the number guessing game playing" width="400" height="250">
   <p>The program picks a random number from 1 to 100, and the player guesses until they get it right. It tells them “too high” or “too low” after each guess and counts the attempts. It practices random, while loops, if/elif/else, and input().</p>
-
-  <h3>My First Program</h3>
-  <p>The first thing I wrote in Python was <code>print("hi, my name is finot")</code>.
-     Later I wrote this loop:</p>
-  <pre><code>for i in range(3):
-    print("Hello", i)
-  </code></pre>
-
   <p><a href="projects.html">See all my projects →</a></p>
-  <hr>
+  </section>
+  <section id="education">
+    <h2>Education</h2>
+    <h3>BSc in Software Engineering</h3>
+    <p>Addis Ababa Science and Technology University, 2023 – present</p>
 
-  <h2 id="education">Education</h2>
-  <h3>BSc in Software Engineering</h3>
-  <p>Addis Ababa Science and Technology University, 2023 – present</p>
+    <table border="1" cellpadding="8" cellspacing="0">
+      <caption>Academic Record — BSc in Software Engineering</caption>
+      <thead>
+        <tr>
+          <th>Year</th>
+          <th>Semester</th>
+          <th>Course Title</th>
+          <th>Credit</th>
+          <th>Grade</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th rowspan="4">Year 1</th>
+          <td rowspan="2">Semester I</td>
+          <td>General Psychology</td>
+          <td>3</td>
+          <td>A</td>
+        </tr>
+        <tr>
+          <td>Entrepreneurship for Engineers</td>
+          <td>3</td>
+          <td>A</td>
+        </tr>
+        <tr>
+          <td rowspan="2">Semester II</td>
+          <td>Communicative English Language Skills II</td>
+          <td>3</td>
+          <td>A</td>
+        </tr>
+        <tr>
+          <td>Inclusiveness</td>
+          <td>2</td>
+          <td>A</td>
+        </tr>
+        <tr>
+          <th rowspan="4">Year 2</th>
+          <td rowspan="2">Semester I</td>
+          <td>History of Ethiopia and the Horn</td>
+          <td>3</td>
+          <td>A+</td>
+        </tr>
+        <tr>
+          <td>Global Trend</td>
+          <td>2</td>
+          <td>A</td>
+        </tr>
+        <tr>
+          <td rowspan="2">Semester II</td>
+          <td>Economics</td>
+          <td>3</td>
+          <td>A+</td>
+        </tr>
+        <tr>
+          <td>Database Systems</td>
+          <td>4</td>
+          <td>A-</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <th colspan="3">Total credit hours</th>
+          <th>23</th>
+          <th></th>
+        </tr>
+      </tfoot>
+    </table>
+  </section>
 
-  <table border="1" cellpadding="8" cellspacing="0">
-    <caption>Academic Record — BSc in Software Engineering</caption>
-    <thead>
-      <tr>
-        <th>Year</th>
-        <th>Semester</th>
-        <th>Course Title</th>
-        <th>Credit</th>
-        <th>Grade</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <th rowspan="8">Year 1</th>
-        <td rowspan="8">Semester I</td>
-        <td>Logic and Critical Thinking</td>
-        <td>3</td>
-        <td>B+</td>
-      </tr>
-      <tr>
-        <td>General Psychology</td>
-        <td>3</td>
-        <td>A</td>
-      </tr>
-      <tr>
-        <td>Communicative English Language Skills I</td>
-        <td>3</td>
-        <td>A-</td>
-      </tr>
-      <tr>
-        <td>Geography of Ethiopia and the Horn</td>
-        <td>3</td>
-        <td>A-</td>
-      </tr>
-      <tr>
-        <td>Mathematics for Natural Science</td>
-        <td>3</td>
-        <td>A-</td>
-      </tr>
-      <tr>
-        <td>Social Anthropology</td>
-        <td>2</td>
-        <td>A-</td>
-      </tr>
-      <tr>
-        <td>Entrepreneurship for Engineers</td>
-        <td>3</td>
-        <td>A</td>
-      </tr>
-      <tr>
-        <td>Physical Fitness</td>
-        <td>0</td>
-        <td>P</td>
-      </tr>
-      <tr>
-        <th rowspan="7">Year 1</th>
-        <td rowspan="7">Semester II</td>
-        <td>General Physics</td>
-        <td>3</td>
-        <td>A-</td>
-      </tr>
-      <tr>
-        <td>Communicative English Language Skills II</td>
-        <td>3</td>
-        <td>A</td>
-      </tr>
-      <tr>
-        <td>Moral and Civic Education</td>
-        <td>2</td>
-        <td>A-</td>
-      </tr>
-      <tr>
-        <td>Inclusiveness</td>
-        <td>2</td>
-        <td>A</td>
-      </tr>
-      <tr>
-        <td>Emerging Technology for Engineers</td>
-        <td>3</td>
-        <td>A</td>
-      </tr>
-      <tr>
-        <td>Applied Mathematics IB</td>
-        <td>4</td>
-        <td>B+</td>
-      </tr>
-      <tr>
-        <td>Introduction to Software Engineering and Computing</td>
-        <td>4</td>
-        <td>B+</td>
-      </tr>
-      <tr>
-        <th rowspan="5">Year 2</th>
-        <td rowspan="5">Semester I</td>
-        <td>Fundamentals of Programming I</td>
-        <td>3</td>
-        <td>B+</td>
-      </tr>
-      <tr>
-        <td>Discrete Mathematics for Software Engineering</td>
-        <td>3</td>
-        <td>B+</td>
-      </tr>
-      <tr>
-        <td>History of Ethiopia and the Horn</td>
-        <td>3</td>
-        <td>A+</td>
-      </tr>
-      <tr>
-        <td>Global Trend</td>
-        <td>2</td>
-        <td>A</td>
-      </tr>
-      <tr>
-        <td>Probability and Statistics</td>
-        <td>3</td>
-        <td>B+</td>
-      </tr>
-      <tr>
-        <th rowspan="5">Year 2</th>
-        <td rowspan="5">Semester II</td>
-        <td>Economics</td>
-        <td>3</td>
-        <td>A+</td>
-      </tr>
-      <tr>
-        <td>Fundamentals of Programming II</td>
-        <td>3</td>
-        <td>B+</td>
-      </tr>
-      <tr>
-        <td>Digital Logic Design</td>
-        <td>3</td>
-        <td>B+</td>
-      </tr>
-      <tr>
-        <td>Data Communication and Computer Networks</td>
-        <td>4</td>
-        <td>B+</td>
-      </tr>
-      <tr>
-        <td>Database Systems</td>
-        <td>4</td>
-        <td>A-</td>
-      </tr>
-    </tbody>
-    <tfoot>
-      <tr>
-        <th colspan="3">Total credit hours</th>
-        <th>72</th>
-        <th></th>
-      </tr>
-    </tfoot>
-  </table>
-  <hr>
-
-  <h2 id="contact">Contact</h2>
+  <section id="contact">
+    <h2>Contact</h2>
   <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
   <p>Email: <a href="mailto:finotsolomon08@gmail.com">finotsolomon08@gmail.com</a></p>
   <p>Phone: <a href="tel:+251933417093">+251933417093</a></p>
-  <p>GitHub: <a href="https://github.com/fin_sol">github.com/fin_sol</a></p>
+  <p>GitHub: <a href="https://github.com/finot-sol">github.com/fin_sol</a></p>
   <p>LinkedIn: <a href="https://www.linkedin.com/in/finotsolomon">linkedin.com/in/finotsolomon</a></p>
   <p><a href="files/cv_.pdf" download>Download my CV (PDF)</a></p>
 
@@ -276,5 +196,11 @@
     <area shape="circle" coords="300,100,70" href="https://www.linkedin.com/in/finotsolomon" alt="LinkedIn">
     <area shape="rect" coords="420,40,580,160" href="mailto:finotsolomon08@gmail.com" alt="Email">
   </map>
+  </section>
+  </main>
+  <footer>
+  <p>&copy; 2026 Finot solomon. All rights reserved.</p>
+  <p>Last updated: <time datetime="2026-11-05">5 November 2026</time></p>
+</footer>
 </body>
 </html>
