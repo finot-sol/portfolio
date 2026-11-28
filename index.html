@@ -7,353 +7,367 @@
   <meta name="keywords" content="portfolio, software engineering, web developer, HTML">
   <meta name="author" content="Finot Solomon">
   <title>Finot Solomon | Portfolio</title>
-  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <link rel="icon" type="image/png" href="image/favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
- <header>
-  <canvas id="logo" width="120" height="120">Finot Solomon logo</canvas>
-   <h1>Finot Solomon</h1>
-  <img src="image/profile.jpg" alt="Portrait of Finot Solomon" title="Finot Solomon" width="300" height="300">
-  <p>Software Engineering student and aspiring web developer</p>
-  <button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+  <header>
+    <canvas id="logo" width="120" height="120">Finot Solomon logo</canvas>
+    <h1>Finot Solomon</h1>
+    <img src="image/profile.jpg" alt="Portrait of Finot Solomon" title="Finot Solomon" width="300" height="300">
+    <p class="tagline">Software Engineering student and aspiring web developer</p>
+    <button class="btn" type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
 
-<dialog id="hireDialog">
-  <h2>Available for internships</h2>
-  <p>I am available for internships and freelance web projects from June 2027.</p>
-  <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my CV</a>.</p>
-  <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
-</dialog>
-  <nav>
-    <a href="#about">About</a> |
-    <a href="#skills">Skills</a> |
-    <a href="#projects">Projects</a> |
-    <a href="#education">Education</a> |
-    <a href="#contact">Contact</a> |
-    <a href="projects.html">All Projects</a>
-  </nav>
-  
-</header>
-<main>
-  <section id="about">
-    <h2>About Me</h2>
-  <p>Currently, I am immersed in my third year of <strong>Software Engineering</strong> studies. 
-     Crafting &lt;engaging&gt; digital experiences is a genuine passion of mine, &amp; I am fully dedicated to 
-     <mark>evolving into a versatile full-stack web developer</mark>.</p>
-  <p>My technical toolkit currently features <b>Python</b> and <b>C++</b>, alongside growing familiarity with <i>JavaScript</i>I am now learning<abbr title="HyperText Markup Language">HTML</abbr></p>
-  <p>Fun fact: Staying hydrated is my secret fuel—I consume two litres of H<sub>2</sub>O during every coding session!</p>
-  <div>
-      <h3>Listen to my intro</h3>
-      <audio controls>
-        <source src="media/intro.mp3" type="audio/mpeg">
-        Your browser does not support the audio element.
-      </audio>
-    </div>
-</section>
-<aside>
-  <h2>What Inspires Me</h2>
-  <blockquote>
-   "Planting seeds of kindness wherever you go will eventually create a forest of peace." — Jay Shetty
-  </blockquote>
-  <p>My instructor's mantra is that <q>consistent practice surpasses mere theory</q>, which inspires my daily coding routine.</p>
-  <p>Book I am reading: <cite>Clean Code</cite> by Robert C. Martin</p>
-  <h3>A talk I recommend</h3>
-  <iframe src="https://www.youtube.com/embed/7EmboKQH8lM"
-          width="560" height="315"
-          title="YouTube video: Clean Code by Uncle Bob"
-          allowfullscreen>
-  </iframe>
-</aside>
+    <dialog id="hireDialog">
+      <h2>Available for internships</h2>
+      <p>I am available for internships and freelance web projects from June 2027.</p>
+      <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my CV</a>.</p>
+      <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
+    </dialog>
 
-  <section id="skills">
-    <h2>Skills</h2>
-  <ul>
-    <li>Programming Languages
-      <ul type="square">
-        <li>Python</li>
-        <li>C++</li>
-        <li>Java</li>
-      </ul>
-    </li>
-    <li>Web Development
-      <ul type="circle">
-        <li>HTML</li>
-        <li>CSS (learning)</li>
-        <li>JavaScript (next)</li>
-      </ul>
-    </li>
-    <li>Soft Skills
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a href="projects.html">All Projects</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Currently, I am immersed in my third year of <strong>Software Engineering</strong> studies.
+         Crafting &lt;engaging&gt; digital experiences is a genuine passion of mine, &amp; I am fully dedicated to
+         <mark>evolving into a versatile full-stack web developer</mark>.</p>
+      <p>My technical toolkit currently features <b>Python</b> and <b>C++</b>, alongside growing familiarity with <i>JavaScript</i>. I am now learning <abbr title="HyperText Markup Language">HTML</abbr>.</p>
+      <p>Fun fact: Staying hydrated is my secret fuel—I consume two litres of H<sub>2</sub>O during every coding session!</p>
+      <div>
+        <h3>Listen to my intro</h3>
+        <audio controls>
+          <source src="media/intro.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+      </div>
+    </section>
+
+    <aside>
+      <h2>What Inspires Me</h2>
+      <blockquote>
+        "Planting seeds of kindness wherever you go will eventually create a forest of peace." — Jay Shetty
+      </blockquote>
+      <p>My instructor's mantra is that <q>consistent practice surpasses mere theory</q>, which inspires my daily coding routine.</p>
+      <p>Book I am reading: <cite>Clean Code</cite> by Robert C. Martin</p>
+      <h3>A talk I recommend</h3>
+      <iframe src="https://www.youtube.com/embed/7EmboKQH8lM"
+              width="560" height="315"
+              title="YouTube video: Clean Code by Uncle Bob"
+              allowfullscreen>
+      </iframe>
+    </aside>
+
+    <section id="skills">
+      <h2>Skills</h2>
       <ul>
-        <li>Teamwork</li>
-        <li>Presenting</li>
+        <li>Programming Languages
+          <ul>
+            <li>Python</li>
+            <li>C++</li>
+            <li>Java</li>
+          </ul>
+        </li>
+        <li>Web Development
+          <ul>
+            <li>HTML</li>
+            <li>CSS (learning)</li>
+            <li>JavaScript (next)</li>
+          </ul>
+        </li>
+        <li>Soft Skills
+          <ul>
+            <li>Teamwork</li>
+            <li>Presenting</li>
+          </ul>
+        </li>
       </ul>
-    </li>
-  </ul>
-<h3>Skill Levels</h3>
-<p>
-  <label for="lvl-html">HTML</label>
-  <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
-</p>
-<p>
-  <label for="lvl-python">Python</label>
-  <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
-</p>
-<p>
-  <label for="lvl-js">JavaScript</label>
-  <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter>
-</p>
-  <h3>My Learning Roadmap</h3>
-  <ol type="1">
-    <li>HTML structure and content</li>
-    <li>CSS layout and design</li>
-    <li>JavaScript and the DOM</li>
-    <li>PHP and databases</li>
-    <li>Deploy my portfolio online</li>
-  </ol>
 
-  <h3>Tools I Use</h3>
-  <dl>
-    <dt>VS Code</dt>
-    <dd>The code editor I use for every lab.</dd>
-    <dt>Chrome DevTools</dt>
-    <dd>Inspects the HTML of any page and helps me find mistakes.</dd>
-    <dt>Git and GitHub</dt>
-    <dd>Saves versions of my code and shares my projects online.</dd>
-  </dl>
-  </section>
+      <h3>Skill Levels</h3>
+      <p>
+        <label for="lvl-html">HTML</label>
+        <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
+      </p>
+      <p>
+        <label for="lvl-python">Python</label>
+        <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
+      </p>
+      <p>
+        <label for="lvl-js">JavaScript</label>
+        <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter>
+      </p>
 
-  <section id="projects">
-    <h2>Projects</h2>
+      <h3>My Learning Roadmap</h3>
+      <ol>
+        <li>HTML structure and content</li>
+        <li>CSS layout and design</li>
+        <li>JavaScript and the DOM</li>
+        <li>PHP and databases</li>
+        <li>Deploy my portfolio online</li>
+      </ol>
 
-  <article>Contact Book</article>
-  <img src="image/contact-book.png" alt="Screenshot of the contact book running" width="300" height="300">
-  <p>The program lets the user add, search, and list names with phone numbers, and quit when done. It stores the contacts in a dictionary. It practices dictionaries, menus with while loops, and functions.</p>
+      <h3>Tools I Use</h3>
+      <dl>
+        <dt>VS Code</dt>
+        <dd>The code editor I use for every lab.</dd>
+        <dt>Chrome DevTools</dt>
+        <dd>Inspects the HTML of any page and helps me find mistakes.</dd>
+        <dt>Git and GitHub</dt>
+        <dd>Saves versions of my code and shares my projects online.</dd>
+      </dl>
+    </section>
 
-  <article>Number Guessing Game</article>
-  <img src="image/game.png" alt="Screenshot of the number guessing game playing" width="400" height="250">
-  <p>The program picks a random number from 1 to 100, and the player guesses until they get it right. It tells them “too high” or “too low” after each guess and counts the attempts. It practices random, while loops, if/elif/else, and input().</p>
-  <p><a href="projects.html">See all my projects →</a></p>
-  </section>
-  <section id="education">
-    <h2>Education</h2>
-    <h3>BSc in Software Engineering</h3>
-    <p>Addis Ababa Science and Technology University(<abbr title="Addis Ababa Science and Technology University">AASTU</abbr>), 
-<time datetime="2023-09">September 2023</time> - present</p>
-<p>
-  <label for="degree">Degree progress:</label>
-  <progress id="degree" value="40" max="100">40%</progress> 40%
-</p>
-    <table border="1" cellpadding="8" cellspacing="0">
-      <caption>Academic Record — BSc in Software Engineering</caption>
-      <thead>
-        <tr>
-          <th>Year</th>
-          <th>Semester</th>
-          <th>Course Title</th>
-          <th>Credit</th>
-          <th>Grade</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <th rowspan="4">Year 1</th>
-          <td rowspan="2">Semester I</td>
-          <td>General Psychology</td>
-          <td>3</td>
-          <td>A</td>
-        </tr>
-        <tr>
-          <td>Entrepreneurship for Engineers</td>
-          <td>3</td>
-          <td>A</td>
-        </tr>
-        <tr>
-          <td rowspan="2">Semester II</td>
-          <td>Communicative English Language Skills II</td>
-          <td>3</td>
-          <td>A</td>
-        </tr>
-        <tr>
-          <td>Inclusiveness</td>
-          <td>2</td>
-          <td>A</td>
-        </tr>
-        <tr>
-          <th rowspan="4">Year 2</th>
-          <td rowspan="2">Semester I</td>
-          <td>History of Ethiopia and the Horn</td>
-          <td>3</td>
-          <td>A+</td>
-        </tr>
-        <tr>
-          <td>Global Trend</td>
-          <td>2</td>
-          <td>A</td>
-        </tr>
-        <tr>
-          <td rowspan="2">Semester II</td>
-          <td>Economics</td>
-          <td>3</td>
-          <td>A+</td>
-        </tr>
-        <tr>
-          <td>Database Systems</td>
-          <td>4</td>
-          <td>A-</td>
-        </tr>
-      </tbody>
-      <tfoot>
-        <tr>
-          <th colspan="3">Total credit hours</th>
-          <th>23</th>
-          <th></th>
-        </tr>
-      </tfoot>
-    </table>
-  </section>
+    <section id="projects">
+      <h2>Projects</h2>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
-    <p>Email: <a href="mailto:finotsolomon08@gmail.com">finotsolomon08@gmail.com</a></p>
-    <p>Phone: <a href="tel:+2519xxxxxxxx">+251&nbsp;911&nbsp;xxx&nbsp;xxx</a></p>
-    <p>GitHub: <a href="https://github.com/finot-sol">github.com/finot-sol</a></p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/finotsolomon">linkedin.com/in/finotsolomon</a></p>
-    <p><a href="files/cv_.pdf" download>Download my <abbr title="Curriculum Vitae">CV</abbr></a></p>
-    <p> <strong> send me a message</strong></p>
-    <map name="connectmap">
-      <area shape="rect" coords="20,40,180,160" href="https://github.com/fin_sol" alt="GitHub">
-      <area shape="circle" coords="300,100,70" href="https://www.linkedin.com/in/finotsolomon" alt="LinkedIn">
-      <area shape="rect" coords="420,40,580,160" href="mailto:finotsolomon08@gmail.com" alt="Email">
-    </map>
-<form action="thankyou.html" method="POST">
-  
-  <fieldset>
-    <legend>Your Details</legend>
-    <div>
-      <label for="name">Full name:</label>
-      <input type="text" id="name" name="name" required placeholder="Enter your full name">
-    </div>
-    <br>
-    <div>
-      <label for="email">Email:</label>
-      <input type="email" id="email" name="email" required placeholder="name@example.com">
-    </div>
-  </fieldset>
+      <article class="card">
+        <h3>Contact Book</h3>
+        <img src="image/contact-book.png" alt="Screenshot of the contact book running" width="300" height="300">
+        <p>The program lets the user add, search, and list names with phone numbers, and quit when done. It stores the contacts in a dictionary. It practices dictionaries, menus with while loops, and functions.</p>
+      </article>
 
-  <fieldset>
-    <legend>Project Details</legend>
-    <div>
-      <label for="phone">Phone (optional):</label>
-      <input type="tel" id="phone" name="phone" pattern="[0-9]{10,}" placeholder="e.g. 0912345678">
-    </div>
+      <article class="card">
+        <h3>Number Guessing Game</h3>
+        <img src="image/game.png" alt="Screenshot of the number guessing game playing" width="400" height="250">
+        <p>The program picks a random number from 1 to 100, and the player guesses until they get it right. It tells them “too high” or “too low” after each guess and counts the attempts. It practices random, while loops, if/elif/else, and input().</p>
+      </article>
 
-    <p>Preferred contact method:</p>
-    <div>
-      <input type="radio" id="contact-email" name="contact_method" value="email" checked>
-      <label for="contact-email">Email</label>
-      
-      <input type="radio" id="contact-phone" name="contact_method" value="phone">
-      <label for="contact-phone">Phone</label>
-    </div>
-    <br>
-    <div>
-      <label for="meeting-date">Preferred meeting date:</label>
-      <input type="date" id="meeting-date" name="meeting_date">
-    </div>
+      <p><a href="projects.html">See all my projects →</a></p>
+    </section>
 
-    <div>
-      <label for="project-length">Project length (weeks):</label>
-      <input type="number" id="project-length" name="project_length" min="1" max="52">
-    </div>
+    <section id="education">
+      <h2>Education</h2>
+      <h3>BSc in Software Engineering</h3>
+      <p>Addis Ababa Science and Technology University (<abbr title="Addis Ababa Science and Technology University">AASTU</abbr>),
+      <time datetime="2023-09">September 2023</time> - present</p>
+      <p>
+        <label for="degree">Degree progress:</label>
+        <progress id="degree" value="40" max="100">40%</progress> 40%
+      </p>
+      <table>
+        <caption>Academic Record — BSc in Software Engineering</caption>
+        <thead>
+          <tr>
+            <th>Year</th>
+            <th>Semester</th>
+            <th>Course Title</th>
+            <th>Credit</th>
+            <th>Grade</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th rowspan="4">Year 1</th>
+            <td rowspan="2">Semester I</td>
+            <td>General Psychology</td>
+            <td>3</td>
+            <td>A</td>
+          </tr>
+          <tr>
+            <td>Entrepreneurship for Engineers</td>
+            <td>3</td>
+            <td>A</td>
+          </tr>
+          <tr>
+            <td rowspan="2">Semester II</td>
+            <td>Communicative English Language Skills II</td>
+            <td>3</td>
+            <td>A</td>
+          </tr>
+          <tr>
+            <td>Inclusiveness</td>
+            <td>2</td>
+            <td>A</td>
+          </tr>
+          <tr>
+            <th rowspan="4">Year 2</th>
+            <td rowspan="2">Semester I</td>
+            <td>History of Ethiopia and the Horn</td>
+            <td>3</td>
+            <td>A+</td>
+          </tr>
+          <tr>
+            <td>Global Trend</td>
+            <td>2</td>
+            <td>A</td>
+          </tr>
+          <tr>
+            <td rowspan="2">Semester II</td>
+            <td>Economics</td>
+            <td>3</td>
+            <td>A+</td>
+          </tr>
+          <tr>
+            <td>Database Systems</td>
+            <td>4</td>
+            <td>A-</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th colspan="3">Total credit hours</th>
+            <th>23</th>
+            <th></th>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
 
-    <div>
-      <label for="budget">Your budget (ETB):</label>
-      <input type="number" id="budget" name="budget" step="500">
-    </div>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
+      <p>Email: <a href="mailto:finotsolomon08@gmail.com">finotsolomon08@gmail.com</a></p>
+      <p>Phone: <a href="tel:+2519xxxxxxxx">+251&nbsp;911&nbsp;xxx&nbsp;xxx</a></p>
+      <p>GitHub: <a href="https://github.com/finot-sol">github.com/finot-sol</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/finotsolomon">linkedin.com/in/finotsolomon</a></p>
+      <p><a href="files/cv_.pdf" download>Download my <abbr title="Curriculum Vitae">CV</abbr></a></p>
+      <p><strong>Send me a message</strong></p>
+      <map name="connectmap">
+        <area shape="rect" coords="20,40,180,160" href="https://github.com/fin_sol" alt="GitHub">
+        <area shape="circle" coords="300,100,70" href="https://www.linkedin.com/in/finotsolomon" alt="LinkedIn">
+        <area shape="rect" coords="420,40,580,160" href="mailto:finotsolomon08@gmail.com" alt="Email">
+      </map>
 
-    <div>
-      <label for="brief">Attach a project brief:</label>
-      <input type="file" id="brief" name="brief">
-    </div>
+      <form action="thankyou.html" method="POST">
+        <fieldset>
+          <legend>Your Details</legend>
+          <div>
+            <label for="name">Full name:</label>
+            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+          </div>
+          <br>
+          <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required placeholder="name@example.com">
+          </div>
+        </fieldset>
 
-    <div>
-      <label for="color">Preferred website colour:</label>
-      <input type="color" id="color" name="color" value="#0056b3">
-    </div>
-  </fieldset>
+        <fieldset>
+          <legend>Project Details</legend>
+          <div>
+            <label for="phone">Phone (optional):</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10,}" placeholder="e.g. 0912345678">
+          </div>
 
-  <fieldset>
-    <div>
-      <label for="rating">How much do you like my portfolio? (1–10):</label>
-      <input type="range" id="rating" name="rating" min="1" max="10" value="8">
-    </div>
-    <br>
-    <legend>Your Message</legend>
-    <div>
-      <label for="subject">Reason for contacting me:</label>
-      <select id="subject" name="subject" required>
-        <option value="internship">Internship offer</option>
-        <option value="project">Project Inquiry</option>
-        <option value="feedback">Feedback</option>
-        <option value="other">Other</option>
-      </select>
-    </div>
-    <br>
-    <div>
-      <label for="message">Message:</label><br>
-      <textarea id="message" name="message" rows="4" cols="50" required placeholder="Write your message here..."></textarea>
-    </div>
+          <p>Preferred contact method:</p>
+          <div>
+            <input type="radio" id="contact-email" name="contact_method" value="email" checked>
+            <label for="contact-email">Email</label>
 
-    <div>
-      <input type="checkbox" id="copy" name="copy" value="yes">
-      <label for="copy">Send me a copy of this message</label>
-    </div>
-  </fieldset>
+            <input type="radio" id="contact-phone" name="contact_method" value="phone">
+            <label for="contact-phone">Phone</label>
+          </div>
+          <br>
+          <div>
+            <label for="meeting-date">Preferred meeting date:</label>
+            <input type="date" id="meeting-date" name="meeting_date">
+          </div>
 
-  <br>
-  <div>
-    <button type="submit">Send Message</button>
-    <button type="reset">Clear</button>
-  </div>
-</form>
-  </section>
-      <section id="embedded-content">
-    <h2>Project Inspiration & Location</h2>
-    <p>Find my university location or reference resources below:</p>
-    
-    <iframe 
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126115.3188544073!2d38.68266205!3d9.005401!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b85cef5ab402d%3A0x8467b6b037a24d49!2sAddis%20Ababa%2C%20Ethiopia!5e0!3m2!1sen!2set!4v1610000000000!5m2!1sen!2set" 
-      width="600" 
-      height="300" 
-      style="border:0;" 
-      allowfullscreen="" 
-      loading="lazy" 
-      title="Location Map of Addis Ababa">
-    </iframe>
-  </section>
+          <div>
+            <label for="project-length">Project length (weeks):</label>
+            <input type="number" id="project-length" name="project_length" min="1" max="52">
+          </div>
+
+          <div>
+            <label for="budget">Your budget (ETB):</label>
+            <input type="number" id="budget" name="budget" step="500">
+          </div>
+
+          <div>
+            <label for="brief">Attach a project brief:</label>
+            <input type="file" id="brief" name="brief">
+          </div>
+
+          <div>
+            <label for="color">Preferred website colour:</label>
+            <input type="color" id="color" name="color" value="#0056b3">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your Message</legend>
+          <div>
+            <label for="rating">How much do you like my portfolio? (1–10):</label>
+            <input type="range" id="rating" name="rating" min="1" max="10" value="8">
+          </div>
+          <br>
+          <div>
+            <label for="subject">Reason for contacting me:</label>
+            <select id="subject" name="subject" required>
+              <option value="internship">Internship offer</option>
+              <option value="project">Project Inquiry</option>
+              <option value="feedback">Feedback</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <br>
+          <div>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="50" required placeholder="Write your message here..."></textarea>
+          </div>
+
+          <div>
+            <input type="checkbox" id="copy" name="copy" value="yes">
+            <label for="copy">Send me a copy of this message</label>
+          </div>
+        </fieldset>
+
+        <br>
+        <div>
+          <button type="submit" class="btn">Send Message</button>
+          <button type="reset" class="btn btn-secondary">Clear</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="embedded-content">
+      <h2>Project Inspiration &amp; Location</h2>
+      <p>Find my university location or reference resources below:</p>
+
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126115.3188544073!2d38.68266205!3d9.005401!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b85cef5ab402d%3A0x8467b6b037a24d49!2sAddis%20Ababa%2C%20Ethiopia!5e0!3m2!1sen!2set!4v1610000000000!5m2!1sen!2set"
+        width="600"
+        height="300"
+        allowfullscreen=""
+        loading="lazy"
+        title="Location Map of Addis Ababa">
+      </iframe>
+    </section>
   </main>
+
   <footer>
-  <p>&copy; 2026 Finot Solomon. All rights reserved.</p>
-  <p>Last updated: <time datetime="2026-11-05">5 November 2026</time></p>
-</footer>
-<script>
-const canvas = document.getElementById('logo');
-const ctx = canvas.getContext('2d');
+    <p>&copy; 2026 Finot Solomon. All rights reserved.</p>
+    <p>Last updated: <time datetime="2026-11-05">5 November 2026</time></p>
+  </footer>
 
+  <script>
+    const canvas = document.getElementById('logo');
+    const ctx = canvas.getContext('2d');
 
-ctx.fillStyle = "#1f5fa8";
-ctx.fillRect(0, 0, 120, 120);
+    ctx.fillStyle = "#1f5fa8";
+    ctx.fillRect(0, 0, 120, 120);
 
-ctx.beginPath();
-ctx.arc(60, 60, 45, 0, 2 * Math.PI);
-ctx.fillStyle = "white";
-ctx.fill();
+    ctx.beginPath();
+    ctx.arc(60, 60, 45, 0, 2 * Math.PI);
+    ctx.fillStyle = "white";
+    ctx.fill();
 
-ctx.fillStyle = "#1f5fa8";
-ctx.font = "bold 36px Arial";
-ctx.textAlign = "center";
-ctx.textBaseline = "middle";
-ctx.fillText("FS", 60, 62);
-</script>
+    ctx.fillStyle = "#1f5fa8";
+    ctx.font = "bold 36px Arial";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText("FS", 60, 62);
+  </script>
 </body>
 </html>
