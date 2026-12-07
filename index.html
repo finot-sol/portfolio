@@ -13,10 +13,11 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
+  <header id="top">
     <canvas id="logo" width="120" height="120">Finot Solomon logo</canvas>
-    <h1>Finot Solomon</h1>
     <img src="image/profile.jpg" alt="Portrait of Finot Solomon" title="Finot Solomon" width="300" height="300">
+     <div class="hero-text">
+      <h1>Finot Solomon</h1>
     <p class="tagline">Software Engineering student and aspiring web developer</p>
     <button class="btn" type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
 
@@ -27,7 +28,10 @@
       <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
     </dialog>
 
-    <nav>
+  </div>
+  </header>
+
+<nav>
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
@@ -35,7 +39,6 @@
       <a href="#contact">Contact</a>
       <a href="projects.html">All Projects</a>
     </nav>
-  </header>
 
   <main>
     <section id="about">
@@ -71,6 +74,8 @@
 
     <section id="skills">
       <h2>Skills</h2>
+      <div class="skills-grid">
+      <div>
       <ul>
         <li>Programming Languages
           <ul>
@@ -93,21 +98,23 @@
           </ul>
         </li>
       </ul>
-
+</div>
+<div>
       <h3>Skill Levels</h3>
-      <p>
+      <p class="skill-row">
         <label for="lvl-html">HTML</label>
         <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
       </p>
-      <p>
+      <p class="skill-row">
         <label for="lvl-python">Python</label>
         <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
       </p>
-      <p>
+      <p class="skill-row">
         <label for="lvl-js">JavaScript</label>
         <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter>
       </p>
-
+</div>
+<div>
       <h3>My Learning Roadmap</h3>
       <ol>
         <li>HTML structure and content</li>
@@ -116,7 +123,8 @@
         <li>PHP and databases</li>
         <li>Deploy my portfolio online</li>
       </ol>
-
+</div>
+<div>
       <h3>Tools I Use</h3>
       <dl>
         <dt>VS Code</dt>
@@ -126,23 +134,32 @@
         <dt>Git and GitHub</dt>
         <dd>Saves versions of my code and shares my projects online.</dd>
       </dl>
+      </div>
+      </div>
     </section>
 
     <section id="projects">
       <h2>Projects</h2>
-
+   <div class="project-grid">
       <article class="card">
         <h3>Contact Book</h3>
-        <img src="image/contact-book.png" alt="Screenshot of the contact book running" width="300" height="300">
+        <img src="image/contact-book.png" alt="Screenshot of the contact book running" width="300" height="300" class="screenshot">
         <p>The program lets the user add, search, and list names with phone numbers, and quit when done. It stores the contacts in a dictionary. It practices dictionaries, menus with while loops, and functions.</p>
       </article>
 
       <article class="card">
-        <h3>Number Guessing Game</h3>
-        <img src="image/game.png" alt="Screenshot of the number guessing game playing" width="400" height="250">
+        <h3>Number Guessing Game <span class="badge">New</span></h3>
+        <img src="image/game.png" alt="Screenshot of the number guessing game playing" width="400" height="250" class="screenshot">
         <p>The program picks a random number from 1 to 100, and the player guesses until they get it right. It tells them “too high” or “too low” after each guess and counts the attempts. It practices random, while loops, if/elif/else, and input().</p>
       </article>
-
+   </div>
+<section id="code-sample">
+  <h2>Code sample</h2>
+  <pre><code># this loop prints a greeting three times, once for each value of i
+for i in range(3):
+    print("Hello")
+</code></pre>
+</section>
       <p><a href="projects.html">See all my projects →</a></p>
     </section>
 
@@ -155,6 +172,7 @@
         <label for="degree">Degree progress:</label>
         <progress id="degree" value="40" max="100">40%</progress> 40%
       </p>
+      <div class="table-wrap">
       <table>
         <caption>Academic Record — BSc in Software Engineering</caption>
         <thead>
@@ -222,19 +240,22 @@
           </tr>
         </tfoot>
       </table>
+      </div>
     </section>
 
     <section id="contact">
       <h2>Contact</h2>
       <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
+      <div class="contact-links">
       <p>Email: <a href="mailto:finotsolomon08@gmail.com">finotsolomon08@gmail.com</a></p>
       <p>Phone: <a href="tel:+2519xxxxxxxx">+251&nbsp;911&nbsp;xxx&nbsp;xxx</a></p>
       <p>GitHub: <a href="https://github.com/finot-sol">github.com/finot-sol</a></p>
       <p>LinkedIn: <a href="https://www.linkedin.com/in/finotsolomon">linkedin.com/in/finotsolomon</a></p>
       <p><a href="files/cv_.pdf" download>Download my <abbr title="Curriculum Vitae">CV</abbr></a></p>
+      </div>
       <p><strong>Send me a message</strong></p>
       <map name="connectmap">
-        <area shape="rect" coords="20,40,180,160" href="https://github.com/fin_sol" alt="GitHub">
+        <area shape="rect" coords="20,40,180,160" href="https://github.com/finot-sol" alt="GitHub">
         <area shape="circle" coords="300,100,70" href="https://www.linkedin.com/in/finotsolomon" alt="LinkedIn">
         <area shape="rect" coords="420,40,580,160" href="mailto:finotsolomon08@gmail.com" alt="Email">
       </map>
@@ -264,7 +285,6 @@
           <div>
             <input type="radio" id="contact-email" name="contact_method" value="email" checked>
             <label for="contact-email">Email</label>
-
             <input type="radio" id="contact-phone" name="contact_method" value="phone">
             <label for="contact-phone">Phone</label>
           </div>
@@ -369,5 +389,6 @@
     ctx.textBaseline = "middle";
     ctx.fillText("FS", 60, 62);
   </script>
+  <a href="#top" class="back-to-top">↑ Top</a>
 </body>
 </html>
